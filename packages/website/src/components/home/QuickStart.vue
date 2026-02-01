@@ -187,7 +187,7 @@ module.exports = {
     "i18n:build": "auto-i18n build"
   },
   "devDependencies": {
-    "auto-i18n-translation-plugins": "^1.1.16",
+    "auto-i18n-translation-plugins": "^1.1.17",
     "vite": "^5.0.0",
     "@vitejs/plugin-vue": "^5.0.0"
   }

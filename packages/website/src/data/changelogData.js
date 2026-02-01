@@ -1,5 +1,24 @@
 export const versionHistory = [
   {
+    version: 'v1.1.17',
+    date: '2025-02-01',
+    title: '最新版本',
+    changes: [
+      {
+        type: 'feature',
+        description: '新增全局对象兼容性增强：生成的翻译配置文件现在支持低版本浏览器（IE 11+），通过 globalThis → window → global → self 的 fallback 机制确保兼容性'
+      },
+      {
+        type: 'feature',
+        description: '优化 deepScan 功能：新增 $deepScan 全局函数，用于标记模板字符串中需要深度扫描的部分，提升翻译精准度'
+      },
+      {
+        type: 'improvement',
+        description: '改进代码结构：优化翻译函数生成逻辑，所有代码封装在 IIFE 中，避免全局作用域污染'
+      }
+    ]
+  },
+  {
     version: 'v1.1.16',
     date: '2024-12-15',
     title: '推荐版本',

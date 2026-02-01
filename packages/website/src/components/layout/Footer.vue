@@ -36,10 +36,10 @@
           <div class="footer__column">
             <h3 class="footer__heading">社区</h3>
             <ul class="footer__list">
-              <li><a href="https://github.com/xiaoshan5733/auto-i18n-translation-plugins" target="_blank" rel="noopener noreferrer" class="footer__link">GitHub</a></li>
-              <li><a href="https://github.com/xiaoshan5733/auto-i18n-translation-plugins/issues" target="_blank" rel="noopener noreferrer" class="footer__link">问题反馈</a></li>
-              <li><a href="https://github.com/xiaoshan5733/auto-i18n-translation-plugins/discussions" target="_blank" rel="noopener noreferrer" class="footer__link">讨论区</a></li>
-              <li><a href="https://github.com/xiaoshan5733/auto-i18n-translation-plugins/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" class="footer__link">贡献指南</a></li>
+              <li><a href="https://github.com/auto-i18n/auto-i18n-translation-plugins" target="_blank" rel="noopener noreferrer" class="footer__link">GitHub</a></li>
+              <li><a href="https://github.com/auto-i18n/auto-i18n-translation-plugins/issues" target="_blank" rel="noopener noreferrer" class="footer__link">问题反馈</a></li>
+              <li><a href="https://github.com/auto-i18n/auto-i18n-translation-plugins/discussions" target="_blank" rel="noopener noreferrer" class="footer__link">讨论区</a></li>
+              <li><a href="https://github.com/auto-i18n/auto-i18n-translation-plugins/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" class="footer__link">贡献指南</a></li>
             </ul>
           </div>
         </div>
@@ -49,15 +49,15 @@
         <div class="footer__bottom-content">
           <p class="footer__copyright">
             © {{ currentYear }} 自动国际化翻译插件。由 
-            <a href="https://github.com/xiaoshan5733" target="_blank" rel="noopener noreferrer" class="footer__author-link">
-              xiaoshan5733
+            <a href="https://github.com/auto-i18n" target="_blank" rel="noopener noreferrer" class="footer__author-link">
+              auto-i18n
             </a>
             创建
           </p>
           
           <div class="footer__social">
             <a 
-              href="https://github.com/xiaoshan5733/auto-i18n-translation-plugins" 
+              href="https://github.com/auto-i18n/auto-i18n-translation-plugins" 
               target="_blank" 
               rel="noopener noreferrer"
               class="footer__social-link"

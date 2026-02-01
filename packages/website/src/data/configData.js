@@ -116,11 +116,7 @@ originLang: 'en'
 
 // 日文项目
 originLang: 'ja'`,
-        notes: [
-            'full-auto 模式只支持: zh-cn, ja, ko, ru',
-            'semi-auto 模式支持任意语言',
-            '必须确保源语言在 targetLangList 中或单独处理'
-        ]
+        notes: ['full-auto 模式只支持: zh-cn, ja, ko, ru', 'semi-auto 模式支持任意语言']
     },
     {
         category: 'core',
@@ -407,7 +403,7 @@ deepScan: true
 // 深度模式：\`<div>\${$t('你好')}</div>\``,
         notes: [
             '实验性功能，可能影响性能',
-            '能够更精确地翻译模板字符串中的文本',
+            '能够更精确地翻译字符串和模板字符串中的文本',
             '对包含HTML标签或特殊字符的字符串效果更好'
         ]
     },

@@ -9,7 +9,7 @@
                 <div class="hero__text">
                     <div class="hero__badge">
                         <span class="hero__badge-icon">✨</span>
-                        <span class="hero__badge-text">v1.1.16 新版本发布</span>
+                        <span class="hero__badge-text">v1.1.17 新版本发布</span>
                     </div>
 
                     <h1 class="hero__title">
@@ -60,7 +60,7 @@
                         </router-link>
 
                         <a
-                            href="https://github.com/xiaoshan5733/auto-i18n-translation-plugins"
+                            href="https://github.com/auto-i18n/auto-i18n-translation-plugins"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="btn btn-secondary btn-lg"
