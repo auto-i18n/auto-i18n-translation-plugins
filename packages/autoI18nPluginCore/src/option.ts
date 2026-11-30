@@ -24,6 +24,13 @@ const EXCLUDED_CALL = [
     '_createCommentVNode'
 ]
 /**
+ * 自定义 key 生成器
+ * @param text 已归一化的原文（trim 后，单引号转双引号，换行转 \n）
+ * @returns 作为翻译 key 的字符串
+ */
+export type GenerateIdFn = (text: string) => string
+
+/**
  * 默认插件配置选项
  */
 const DEFAULT_OPTION = {
@@ -126,7 +133,12 @@ const DEFAULT_OPTION = {
     /**
      * 语言json存储模式：'merged'（所有语言合并到一个json）或 'split'（每种语言单独一个json）
      */
-    languageJsonMode: 'merged' as 'merged' | 'split'
+    languageJsonMode: 'merged' as 'merged' | 'split',
+
+    /**
+     * 自定义翻译 key 生成器，不配置时使用内置哈希算法
+     */
+    generateId: null as GenerateIdFn | null
 }
 
 /**

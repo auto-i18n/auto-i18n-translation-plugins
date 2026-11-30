@@ -405,6 +405,38 @@ import '../lang/index.js' // 📍 必须在入口文件中第一行引入，文�
 | isClear              | boolean    | ❌   | `false`                  | 是否清除已经不在上下文中的内容（清除项目中不再使用到的源语言键值对）,仅仅支持打包模式下使用 |
 | isClearSpace         | boolean    | ❌   | `false`                  | 是否清除源字符串中左右两边的空格，默认会保留空格                                            |
 | languageJsonMode     | string     | ❌   | `'merged'`               | 语言JSON存储模式：`'merged'`（所有语言合并到一个index.json）或 `'split'`（每种语言单独一个json文件） |
+| generateId           | (text) => string      | ❌ | `null`         | 自定义翻译 key 生成器。传入后以返回值作为 key；不传入则使用内置哈希算法 |
+
+---
+
+## 🔑 自定义翻译 key（generateId）
+
+插件默认用内置哈希算法生成翻译 key，例如「你好」会得到 `dzq52`，源码里写出来是 `$t('dzq52','你好','lang')`。
+
+如果希望自己决定 key 的形态（比如换成 md5 这类碰撞概率更低的算法，或者换成可读的 key 方便 review），配置 `generateId` 即可。传入后完全以它返回的值作为 key，插件不做额外改写；不传入则保持原来的哈希逻辑不变。
+
+```ts
+import { createHash } from 'node:crypto'
+
+autoI18n({
+    // 用 md5 前 8 位，碰撞概率降到可以忽略
+    generateId: text => createHash('md5').update(text).digest('hex').slice(0, 8)
+})
+```
+
+加业务前缀，方便按模块筛选：
+
+```ts
+autoI18n({
+    generateId: text => `demo_${text}`
+})
+```
+
+**注意事项：**
+
+- key 会被拼进生成的代码字符串，所以不要返回含单引号、双引号、反斜杠、换行的值，否则生成的代码会出现语法错误。插件不做校验，返回什么就用什么。
+- 插件不检测 key 是否重复。两条不同原文若得到同一个 key，`lang/index.json` 里后写入的会覆盖先写入的，请自行保证生成算法足够分散。
+- key 一旦上线就不要再改算法。切换生成规则会让 `lang/` 里已有的 key 全部对不上，已发布的调用方也会失效。
 
 ---
 

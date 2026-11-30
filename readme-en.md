@@ -402,6 +402,30 @@ Starting from v1.1.17, all global functions and objects are mounted through an i
 | isClear              | boolean    | ❌       | `false`                  | Whether to clear content not in context (clear source language key-value pairs not in context), only supported in build mode |
 | isClearSpace         | boolean    | ❌       | `false`                  | Whether to remove whitespace from both ends of source strings, whitespace is preserved by default                            |
 | languageJsonMode     | string     | ❌       | `'merged'`               | Language JSON storage mode: `'merged'` (all languages in one index.json) or `'split'` (separate json file for each language) |
+| generateId           | (text) => string      | ❌       | `null`         | Custom translation key generator. Its return value is used as the key; the built-in hash applies when omitted |
+
+---
+
+## 🔑 Custom translation keys (`generateId`)
+
+By default the plugin generates keys with a built-in hash, so `Hello` becomes something like `e9jc70b` and the emitted call reads `$t('e9jc70b','Hello','lang')`.
+
+Configure `generateId` if you want to decide the shape of the key yourself — a stronger hash such as md5, or a readable key that is easier to review. Whatever it returns is used as the key as-is; leave it unset and the original hash logic stays untouched.
+
+```ts
+import { createHash } from 'node:crypto'
+
+autoI18n({
+    // md5 truncated to 8 chars: collisions become negligible
+    generateId: text => createHash('md5').update(text).digest('hex').slice(0, 8)
+})
+```
+
+Notes:
+
+- The key ends up inside generated code strings, so avoid returning values containing single quotes, double quotes, backslashes or line breaks — they would break the emitted code. The plugin does not validate your return value; it is used as-is.
+- The plugin does not detect duplicate keys. If two different strings produce the same key, the later entry overwrites the earlier one in `lang/index.json`, so make sure your algorithm spreads keys well enough.
+- Do not change the algorithm once keys are in production: switching the rule invalidates every existing key in `lang/`.
 
 ---
 
