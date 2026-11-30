@@ -165,6 +165,9 @@ export function createI18nTranslator(createOption: {
  * @return {*}
  */
 export function generateId(key: string) {
+    // 配置了自定义生成器则以它为准，否则保持原有哈希逻辑
+    if (option.generateId) return option.generateId(key)
+
     let hash = 0
     for (let i = 0; i < key.length; i++) {
         const charCode = key.charCodeAt(i)
