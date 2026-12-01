@@ -1,7 +1,7 @@
 {
     "name": "@auto-i18n/website",
     "private": true,
-    "version": "1.0.1",
+    "version": "1.0.2",
     "type": "module",
     "description": "Official website for auto-i18n-translation-plugins - Automatic internationalization solution",
     "scripts": {

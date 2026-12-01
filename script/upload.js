@@ -7,7 +7,8 @@
 // 设置发包分支 npm config set publish-branch beta 默认是main
 // script/upload.js
 // @ts-check
-import { TypeDirNameMap } from './enums.js'
+import { TypeDirNameMap, TypeEnum } from './enums.js'
+import { spawnSync } from 'node:child_process'
 import { writeFile } from 'fs/promises'
 import readline from 'readline'
 import shell from 'shelljs'
@@ -32,10 +33,45 @@ const buildCmd = 'pnpm run build'
 // 定义发布命令
 const publishCmd = 'pnpm publish'
 
+/** @param {string[]} args */
+const publishCurrent = args => {
+    if (
+        !args.includes('--current') ||
+        args.some(arg => arg !== '--current' && arg !== '--dry-run')
+    ) {
+        console.error('Usage: pnpm upload --current [--dry-run]')
+        process.exitCode = 1
+        return
+    }
+
+    const filters = Object.entries(TypeDirNameMap)
+        .filter(([type]) => type !== TypeEnum.WEBSITE)
+        .flatMap(([, dir]) => ['--filter', `./packages/${dir}`])
+    const publishArgs = [
+        'publish',
+        '--registry=https://registry.npmjs.org/',
+        '--access=public',
+        '--no-git-checks'
+    ]
+    if (args.includes('--dry-run')) publishArgs.push('--dry-run')
+
+    for (const command of [['run', 'build'], publishArgs]) {
+        const result = spawnSync('pnpm', ['-r', ...filters, ...command], { stdio: 'inherit' })
+        if (result.error) throw result.error
+        if (result.status !== 0) {
+            process.exitCode = result.status ?? 1
+            return
+        }
+    }
+}
+
 /**
  * 主函数，负责执行打包、修改版本号、提交代码和上传包的操作
  */
 const run = async () => {
+    const args = process.argv.slice(2)
+    if (args.some(arg => arg.startsWith('--'))) return publishCurrent(args)
+
     // 批量打包
     console.log(chalk.green`\n开始打包\n`)
     for (let key in TypeDirNameMap) {
@@ -44,7 +80,7 @@ const run = async () => {
     console.log(chalk.green`\n打包完成!\n`)
 
     // 特性版本
-    const versionType = process.argv[2] || VersionTypeEnum.PATCH
+    const versionType = args[0] || VersionTypeEnum.PATCH
 
     console.log(chalk.green`\n开始修改版本号\n`)
 
