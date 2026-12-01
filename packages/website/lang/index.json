@@ -9601,5 +9601,113 @@
 		"ko": "",
 		"ru": "",
 		"fr": ""
+	},
+	"bta3ve8k": {
+		"zh-cn": "<div class=\"footer__brand\" data-v-f42c231d><div class=\"footer__logo\" data-v-f42c231d><span class=\"footer__logo-icon\" data-v-f42c231d>🌐</span><span class=\"footer__logo-text\" data-v-f42c231d>自动国际化翻译插件</span></div><p class=\"footer__description\" data-v-f42c231d> 基于Babel的强大自动国际化解决方案，支持Vue、React等多种框架。 </p></div>",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"btbwmgph": {
+		"zh-cn": "<div class=\"footer__column\" data-v-f42c231d><h3 class=\"footer__heading\" data-v-f42c231d>社区</h3><ul class=\"footer__list\" data-v-f42c231d><li data-v-f42c231d><a href=\"https://github.com/auto-i18n/auto-i18n-translation-plugins\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"footer__link\" data-v-f42c231d>GitHub</a></li><li data-v-f42c231d><a href=\"https://github.com/auto-i18n/auto-i18n-translation-plugins/issues\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"footer__link\" data-v-f42c231d>问题反馈</a></li><li data-v-f42c231d><a href=\"https://github.com/auto-i18n/auto-i18n-translation-plugins/discussions\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"footer__link\" data-v-f42c231d>讨论区</a></li><li data-v-f42c231d><a href=\"https://github.com/auto-i18n/auto-i18n-translation-plugins/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"footer__link\" data-v-f42c231d>贡献指南</a></li></ul></div>",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"nkz0hj18j": {
+		"zh-cn": "<div class=\"footer__social\" data-v-f42c231d><a href=\"https://github.com/auto-i18n/auto-i18n-translation-plugins\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"footer__social-link\" aria-label=\"GitHub 仓库\" data-v-f42c231d><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\" data-v-f42c231d><path d=\"M12 0C5.374 0 0 5.373 0 12 0 17.302 3.438 21.8 8.207 23.387c.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z\" data-v-f42c231d></path></svg></a><a href=\"https://www.npmjs.com/package/auto-i18n-translation-plugins\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"footer__social-link\" aria-label=\"npm 包\" data-v-f42c231d><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\" data-v-f42c231d><path d=\"M0 7.334v8h6.666v1.332H12v-1.332h12v-8H0zm6.666 6.664H5.334v-4H3.999v4H1.335V8.667h5.331v5.331zm4 0v1.336H8.001V8.667h5.334v5.332h-2.669v-.001zm12.001 0h-1.33v-4h-1.336v4h-1.335v-4h-1.33v4h-2.671V8.667h8.002v5.331zM10.665 10H12v2.667h-1.335V10z\" data-v-f42c231d></path></svg></a></div>",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"eu32ycl": {
+		"zh-cn": "能够更精确地翻译字符串和模板字符串中的文本",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"sh4f7qwj": {
+		"zh-cn": "<div class=\"hero__badge\" data-v-e33cd988><span class=\"hero__badge-icon\" data-v-e33cd988>✨</span><span class=\"hero__badge-text\" data-v-e33cd988>v1.1.17 新版本发布</span></div><h1 class=\"hero__title\" data-v-e33cd988><span class=\"hero__title-main\" data-v-e33cd988>自动国际化翻译</span><span class=\"hero__title-sub\" data-v-e33cd988>一键多语言神器</span></h1><p class=\"hero__description\" data-v-e33cd988> 基于Babel AST的智能翻译插件，零侵入式改造，支持Vue、React等主流框架。 让您的应用瞬间支持全球化，告别手工翻译的痛苦。 </p><div class=\"hero__features\" data-v-e33cd988><div class=\"hero__feature\" data-v-e33cd988><span class=\"hero__feature-icon\" data-v-e33cd988>⚡</span><span class=\"hero__feature-text\" data-v-e33cd988>零侵入式</span></div><div class=\"hero__feature\" data-v-e33cd988><span class=\"hero__feature-icon\" data-v-e33cd988>🎯</span><span class=\"hero__feature-text\" data-v-e33cd988>智能AST</span></div><div class=\"hero__feature\" data-v-e33cd988><span class=\"hero__feature-icon\" data-v-e33cd988>🌐</span><span class=\"hero__feature-text\" data-v-e33cd988>多翻译器</span></div><div class=\"hero__feature\" data-v-e33cd988><span class=\"hero__feature-icon\" data-v-e33cd988>🔧</span><span class=\"hero__feature-text\" data-v-e33cd988>高度可配</span></div></div>",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"fa0iq8eq": {
+		"zh-cn": "<div class=\"hero__stats\" data-v-e33cd988><div class=\"hero__stat\" data-v-e33cd988><div class=\"hero__stat-number\" data-v-e33cd988>128K+</div><div class=\"hero__stat-label\" data-v-e33cd988>npm下载量</div></div><div class=\"hero__stat\" data-v-e33cd988><div class=\"hero__stat-number\" data-v-e33cd988>256+</div><div class=\"hero__stat-label\" data-v-e33cd988>GitHub星标</div></div><div class=\"hero__stat\" data-v-e33cd988><div class=\"hero__stat-number\" data-v-e33cd988>12+</div><div class=\"hero__stat-label\" data-v-e33cd988>支持框架</div></div></div>",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"toalnbbf": {
+		"zh-cn": "<div class=\"hero__demo-header\" data-v-e33cd988><div class=\"hero__demo-controls\" data-v-e33cd988><span class=\"hero__demo-control hero__demo-control--red\" data-v-e33cd988></span><span class=\"hero__demo-control hero__demo-control--yellow\" data-v-e33cd988></span><span class=\"hero__demo-control hero__demo-control--green\" data-v-e33cd988></span></div><div class=\"hero__demo-title\" data-v-e33cd988>代码转换演示</div></div>",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"xzcrdyhj": {
+		"zh-cn": "<div class=\"quickstart__features-mini\" data-v-aa9ce748><div class=\"quickstart__feature-mini\" data-v-aa9ce748><span class=\"quickstart__feature-icon\" data-v-aa9ce748>⚡</span><span class=\"quickstart__feature-text\" data-v-aa9ce748>零配置</span></div><div class=\"quickstart__feature-mini\" data-v-aa9ce748><span class=\"quickstart__feature-icon\" data-v-aa9ce748>📦</span><span class=\"quickstart__feature-text\" data-v-aa9ce748>支持Vite</span></div><div class=\"quickstart__feature-mini\" data-v-aa9ce748><span class=\"quickstart__feature-icon\" data-v-aa9ce748>🔧</span><span class=\"quickstart__feature-text\" data-v-aa9ce748>可自定义</span></div></div>",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"df4tck4": {
+		"zh-cn": "最新版本",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"hwzwy22p": {
+		"zh-cn": "新增全局对象兼容性增强：生成的翻译配置文件现在支持低版本浏览器（IE 11+），通过 globalThis → window → global → self 的 fallback 机制确保兼容性",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"n7agfn1o": {
+		"zh-cn": "优化 deepScan 功能：新增 $deepScan 全局函数，用于标记模板字符串中需要深度扫描的部分，提升翻译精准度",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
+	},
+	"y0c4wn16": {
+		"zh-cn": "改进代码结构：优化翻译函数生成逻辑，所有代码封装在 IIFE 中，避免全局作用域污染",
+		"zh-tw": "",
+		"en": "",
+		"ja": "",
+		"ko": "",
+		"ru": "",
+		"fr": ""
 	}
 }
